@@ -1,0 +1,23 @@
+3D_PRINT
+
+004-uniBox-uniMDA-ART-1.scad
+004-uniBox-uniMDA-ART-2.3mf
+
+18.84 g model - konecna hmotnost vyrobku
+12.36 g purged - vymena filamentov
+ 3.34 g tower - korekcie po vymene filamentu (stvorcovy kolacik)
+34.53 g total - celkova spotreba filamentu
+-----
+ 3.58 g - F1 - biely  METAL
+ 3.47 g - F2 - bierny RUBER
+ 8.43 g - F3 - modry  BOARD
+19.50 g - F4 - sivy   PLATE
+-----
+36x vymena filamentu
+2m17m trvanie
+2026-11-05 19:00 - 21:15
+-----
+
+# --- end ---
+ 
+
