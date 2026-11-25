@@ -1,0 +1,21 @@
+3D_PRINT
+
+
+006-uniBox-uniPSU-ART-1.scad
+006-uniBox-uniPSU-ART-2-E1.3mf
+019-006-filament.txt
+
+2026-11-25-1
+12.33g E1/mPLA 53m10s
+
+Experimental:
+ - spevnene drziaky pre zasuvanie deklu
+ - spevneny slot pre zasuvanie MDA, aby sa nevylamoval
+ - spevneny koridor a smerovanie PSU v tray
+ - opravena hustota portov, aby ich tlaciaren nezlievala
+   (Other/Fuzzy skin generator mode/Combined alebo Extrussion (Displacement robilo to zlievanie)
+   Vyska vrstvy opravena na 0.16mm High Quality @BBLX1C
+
+# --- end ---
+ 
+
